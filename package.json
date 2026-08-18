@@ -1,0 +1,36 @@
+{
+  "name": "codeguard",
+  "version": "0.1.0",
+  "description": "Fast, deterministic, non-AI code review and quality-gate CLI",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "codeguard": "./bin/codeguard.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'no-op: CodeGuard dogfoods itself, see codeguard --all'"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.0.1",
+    "typescript": "^5.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.16.2",
+    "vitest": "^2.0.4"
+  }
+}
